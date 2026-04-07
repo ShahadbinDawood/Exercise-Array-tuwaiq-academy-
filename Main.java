@@ -44,20 +44,18 @@ public class Main {
     //calculate the sum first than the average than compared
 
          */
-        //q3
         /*
-        int[] arr ={20,30,40};
-        int max = 0;
-        for (int i = 0; i < arr.length; i++) {
-            if(arr[i]>max){
-                max=arr[i];
-            }
+        //q3
 
-        }
+        int[] arr ={20,30,40};
+        int max = 0 ;
+        if (arr[0]>arr[arr.length-1]){
+            max =arr[0];
+        }else  max=arr[arr.length-1];
         System.out.println("Larger value between first and last element: "+max);
         //using for to check what is the bigger number
 
-         */
+ */
         /*
         //q4
         int[] arr ={20,30,40};
